@@ -2,7 +2,7 @@
     $primary  = config('landing-kit.color_primary', '#1a56db');
     $accent   = config('landing-kit.color_accent', '#ff6600');
     $appName  = config('landing-kit.app_name', config('app.name'));
-    $company  = config('landing-kit.company_name', 'Alxtexh Enterprise');
+    $company  = config('landing-kit.company_name', config('app.name'));
     $email    = config('landing-kit.support_email', '');
     $phone    = config('landing-kit.phone', '');
     $logo     = config('landing-kit.logo_path');

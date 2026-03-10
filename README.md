@@ -26,7 +26,7 @@ A plug-and-play **Laravel landing page + error pages** package. Install it in an
     "repositories": [
         {
             "type": "vcs",
-            "url": "https://github.com/alxtexh/landing-kit"
+            "url": "https://github.com/enterprisealxtexh/landing-page"
         }
     ]
 }
@@ -35,7 +35,7 @@ A plug-and-play **Laravel landing page + error pages** package. Install it in an
 Then run:
 
 ```bash
-composer require alxtexh/landing-kit:dev-main
+composer require enterprisealxtexh/landing-kit:dev-main
 ```
 
 ### Step 2 — Install
@@ -56,17 +56,17 @@ php artisan landing-kit:install --views
 Edit `config/landing-kit.php`:
 
 ```php
-'app_name'      => 'CommsGrid',
+'app_name'      => env('APP_NAME', 'MyApp'),
 'tagline'       => 'Precision Messaging Redefined.',
 'color_primary' => '#1a56db',
 'color_accent'  => '#ff6600',
-'logo_path'     => '/logo/CommsGrid.png',
+'logo_path'     => '/logo/logo.png',
 'login_url'     => '/app/login',
 'register_url'  => '/app/register',
-'support_email' => 'support@paygrid.co.ke',
-'phone'         => '+254 708 588 464',
+'support_email' => 'support@yourdomain.com',
+'phone'         => '+1 800 000 0000',
 'location'      => 'Nairobi, Kenya',
-'company_name'  => 'Alxtexh Enterprise',
+'company_name'  => 'Your Company',
 ```
 
 ### Step 4 — Add your logo

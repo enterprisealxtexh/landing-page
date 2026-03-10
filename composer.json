@@ -1,5 +1,5 @@
 {
-    "name": "alxtexh/landing-kit",
+    "name": "enterprisealxtexh/landing-kit",
     "description": "A plug-and-play Laravel landing page + error pages kit with professional design, Tailwind v4 theme, and full customisation via config.",
     "keywords": ["laravel", "landing-page", "error-pages", "tailwind", "filament"],
     "license": "MIT",
